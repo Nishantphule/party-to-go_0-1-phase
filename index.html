@@ -1,0 +1,1578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Party to Go - Phase 0-1 Implementation Plan</title>
+    <script type="text/javascript" src="https://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=XW8hQHOzBuZ02DCe3BA3bI_YoaYuFVL8gEb2eSW5iKo2AOZZDTkLrwvt_Aim8Zb5-J7gBtSCzoMUQGNXHAC75J5kMS1AcyPg9TjiO4WeK20WTyS0biMwLPzd7pBV-5L46AlIHNv6RRAvhQgK-vnd1YpNcjPUpfsCHjAoK-HoOWejtYxB-eDlMRhctqNobn5aoi_-T58YFlbqW77t51g6HOPqL0nlB8k6B6cbfpC35iD0z9gJscW9eJubyUfgUM6bQBhJ2tcilD2ITTqRcpP7nlaDeNEYXeTdmLJ-W8WLeB8bSs-OIvZQaPaHoLAeC_p1mfd5ozMKkUriXb6II7rKYxNZpTV2vu843-8tCQFqtpfIKxQRHc7peyv70rTlGydgLUFGCDDMLfFpLoxDd8OXAodXx0gMVZRiPj9onmuxHIkq3aQjYnAGb21NVsEtFCMkHtuV598ratKgMPldNWWHhBbw5IhLgZRFlGC_CH4JRLlIl5yc6Xo4MR8ReXW5BjnrRsjdrghtH1fYUslMYA__xOdjaYVRsnR2F62yKBgIgHJxs6iTZIQrKJGsqOP1qb-_CE43ucWpuWP34XdaO21L5k8QrtQQT0JsR5lvX-H2M2gbk0_hHRGsK2d27Q8SCqRng5_mGWPm0I6u765MMiutHRjv9HQHnvHQfOnELWEJzrV_etWdijxvkJVqy7eS_VgdxX8kVJMHMyBkabPS4fXFPWLNwc1tjOo35RYi1EY9FcFj5mV1fYTvu9N_2BCzQjWKR7UsuXpk2bGDpGkFWT9vvlXz91dDVT0t2hhRu1xq3NuOWvCBlbmn9IcShGBYVib-aIdKYx8MKNNq2O9vI54iZkDbdc7WBFY8-vQKq6DRvdLss60h2lqa3LCXvM61ZZEYNYEcZZVdUX-mdJCRUyQoJ0SeDlPydi1C_kuB1ofdVNstpQmS5CcMNX1VGhAAyinDOzcKMoMypjFX0ey9hjKomkhHDe7ReLoJyvu0TyN929UnfwFBcZBioyapm2aHB715WKctSyTlMyNykvsCEIaiwQB8_PIQqNRdCnqZC0CdpN3DOHrT5KV7ZeolH5LMg_hhlt2JqfBC-pOnZJhzoDRGClzm-SeRB3DHxr7WLPs5G9nceg68Dwrw-NpfpuVLZD0Ez5PUCFEtwjWf_HKIC-j40zKBBEOdW1GqrnnhoQLjrOQ3pNVbet9lc6JBXBDtN5o4cS8BCcCjnyMPmXnY3NH0lG05LnCyQff8G1Mo2VH45P1dFm_NNe0HvZE_HvCfpcywlzYO2sJdA9jMn0GQATRVN4vfhnpGWIuXHVRM8gqOzz1NQkdKH_5A0LJRljdOEiojzhc0mvyBSkaFdz01558WtzO4Teap3CTCsh0-49X9ui0VZ0dKdHLlH5py3xl6q9pWQkiUBQUI_Qf7bNo8ON-IdyUfsBXCc8oO7KUJxTrAjL1ud6xR5BqMoumLd1giEObZUgyNjX_iYuHt1zfmumKbC1J_8LSGyVTtnrQhQK6OW6InuPQEenKPSz2o-cmKw4ZD1qgWGCh5Ol6vMm3aYfV_3TvTZE7TYOV5De3HwIptXFr8iq9VpMOnPp5YYP4jf6gnx0ZyXuPTUmrJQoDlTxR9RYbkErKPsWduKrHaL4gn9P2QbxSKQvyQFMuzeZBJ17yUQyixGS-D7uafj2yFVgm0AmNclqWxksrfJM4XVXMyKC4lph9Tz3T4YcYRt2Km14Tce9XVlR0CFAoGTpqnKOIbz-056yPAYu2GTqb0s7-8z1tbJ5HYMboxGfc3vcbWW6RgI7W86ZNoKnOsYoAh1-8yLB0XtCvMEqb5TjRp9Ww7N72SVg8MPrBRWVOwBo3SqsQIC_IOte-XqLcoAabdSQralvzq-JpBSuaaIYb51pf8Pvr6pl7BMHz2T5Xtg1bnmlBROennDr17c4_FpgOpxV6LaIOUVcIS9sYB9MKuj8Guw7HXpIOakTcHt3SheGTWcebsA3A79sKqPd4jlMizxFzs0QWJxv_nH2mMBbl218pAPXkG4MWlqpfp6FKP7Ez6lfr7QSOKhVTGSYi663akmYrfV2QEzECEisXKzpapibi7-gBmQofdjZt0dOPZ1CwRiaF9HZ0cINcvc1vNHqb413DmA9U77lgJmdtnt-pKR0gy0cIntGeaaIBX_lb-fFg0EpygWVXPkj3T9ZO74EFrroDXeIrIIGxROvwky5EnkqAPZ6llptqz3h9ENudvZhHLxT1sVUpvCs_1o_CX1NLFr41uABY-Hxtctx_9sA6bT-6jPRB0f78dSrzRPjwmA3vuyxpD7Cz2-hkZJkmELwwfpqXCo1OReKUr8Cpetw7EBipnJnfRvFhHozOEW_bjIUgFbRV-fshKZKGCxGw9UokMS2Paog" charset="UTF-8"></script><style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 0;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        /* Enhanced scroll animations */
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: translateY(50px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @keyframes slideUpFade {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Smooth section transitions */
+        .section {
+            scroll-snap-align: start;
+            scroll-snap-stop: always;
+            transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+        }
+
+        .presentation-container {
+            scroll-snap-type: y proximity;
+        }
+
+        /* Parallax effect for title */
+        .section-title {
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Add subtle shadow between sections */
+        .section:not(:first-child) {
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        /* Smooth fade effect on scroll */
+        @keyframes smoothFadeIn {
+            from {
+                opacity: 0;
+                filter: blur(5px);
+            }
+            to {
+                opacity: 1;
+                filter: blur(0);
+            }
+        }
+
+        .section.visible {
+            animation: smoothFadeIn 0.6s ease-out forwards;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        .presentation-container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            position: relative;
+        }
+
+        .section {
+            padding: 80px 80px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+            background: white;
+            position: relative;
+        }
+
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-title {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+            animation: none !important;
+        }
+
+        .section-title .section-content {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+
+        .section:first-child {
+            min-height: 100vh;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        @keyframes glow {
+            0%, 100% {
+                box-shadow: 0 0 5px rgba(241, 41, 103, 0.3);
+            }
+            50% {
+                box-shadow: 0 0 20px rgba(241, 41, 103, 0.6);
+            }
+        }
+
+        @keyframes countUp {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes progressBar {
+            from {
+                width: 0;
+            }
+        }
+
+        /* Scroll-triggered animations */
+        .section.visible .section-content > * {
+            animation: fadeInUp 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+        }
+
+        /* Enhanced scroll reveal animations */
+        .section.visible {
+            animation: fadeInScale 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+        }
+
+        .section.visible .section-content h1 {
+            animation-delay: 0.1s;
+        }
+
+        .section.visible .section-content h2 {
+            animation-delay: 0.15s;
+        }
+
+        .section.visible .section-content p {
+            animation-delay: 0.3s;
+        }
+
+        .section.visible .section-content ul li,
+        .section.visible .section-content ol li {
+            animation: slideInLeft 0.5s ease-out forwards;
+            opacity: 0;
+        }
+
+        .section.visible .section-content ul li:nth-child(1),
+        .section.visible .section-content ol li:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+
+        .section.visible .section-content ul li:nth-child(2),
+        .section.visible .section-content ol li:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+
+        .section.visible .section-content ul li:nth-child(3),
+        .section.visible .section-content ol li:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        .section.visible .section-content ul li:nth-child(4),
+        .section.visible .section-content ol li:nth-child(4) {
+            animation-delay: 0.5s;
+        }
+
+        .section.visible .section-content ul li:nth-child(5),
+        .section.visible .section-content ol li:nth-child(5) {
+            animation-delay: 0.6s;
+        }
+
+        .section.visible .section-content ul li:nth-child(6),
+        .section.visible .section-content ol li:nth-child(6) {
+            animation-delay: 0.7s;
+        }
+
+        .section.visible .section-content ul li:nth-child(7),
+        .section.visible .section-content ol li:nth-child(7) {
+            animation-delay: 0.8s;
+        }
+
+        .section.visible .section-content ul li:nth-child(n+8),
+        .section.visible .section-content ol li:nth-child(n+8) {
+            animation-delay: 0.9s;
+        }
+
+        .section.visible .phase-card {
+            animation: slideInLeft 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        .section.visible .phase-card:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+
+        .section.visible .phase-card:nth-child(2) {
+            animation-delay: 0.4s;
+        }
+
+        .section.visible .phase-card:nth-child(3) {
+            animation-delay: 0.6s;
+        }
+
+        .section.visible .phase-card:nth-child(4) {
+            animation-delay: 0.8s;
+        }
+
+        .section.visible .column {
+            animation: slideInLeft 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        .section.visible .column:nth-child(1) {
+            animation-delay: 0.3s;
+        }
+
+        .section.visible .column:nth-child(2) {
+            animation-delay: 0.5s;
+        }
+
+        .section.visible .resource-grid .resource-item,
+        .section.visible .risk-item {
+            animation: slideInRight 0.6s ease-out forwards;
+            opacity: 0;
+        }
+
+        .section.visible .resource-grid .resource-item:nth-child(1),
+        .section.visible .risk-item:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+
+        .section.visible .resource-grid .resource-item:nth-child(2),
+        .section.visible .risk-item:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+
+        .section.visible .resource-grid .resource-item:nth-child(3),
+        .section.visible .risk-item:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        .section.visible .resource-grid .resource-item:nth-child(4),
+        .section.visible .risk-item:nth-child(4) {
+            animation-delay: 0.5s;
+        }
+
+        .section.visible .resource-grid .resource-item:nth-child(5),
+        .section.visible .risk-item:nth-child(5) {
+            animation-delay: 0.6s;
+        }
+
+        .section.visible .resource-grid .resource-item:nth-child(6),
+        .section.visible .risk-item:nth-child(6) {
+            animation-delay: 0.7s;
+        }
+
+        .section.visible .fte-explanation {
+            animation: fadeInUp 0.6s ease-out forwards;
+            animation-delay: 0.1s;
+            opacity: 0;
+        }
+
+        .section.visible .fte-summary {
+            animation: scaleIn 0.5s ease-out forwards;
+            animation-delay: 0.9s;
+            opacity: 0;
+        }
+
+        .section.visible .metric-table tr {
+            animation: fadeInUp 0.5s ease-out forwards;
+            opacity: 0;
+        }
+
+        .section.visible .metric-table tr:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+
+        .section.visible .metric-table tr:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+
+        .section.visible .metric-table tr:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        .section.visible .metric-table tr:nth-child(4) {
+            animation-delay: 0.5s;
+        }
+
+        .section.visible .metric-table tr:nth-child(5) {
+            animation-delay: 0.6s;
+        }
+
+        .section.visible .metric-table tr:nth-child(6) {
+            animation-delay: 0.7s;
+        }
+
+        .section.visible .metric-table tr:nth-child(7) {
+            animation-delay: 0.8s;
+        }
+
+        .section.visible .success-box {
+            animation: scaleIn 0.6s ease-out forwards;
+            animation-delay: 0.8s;
+            opacity: 0;
+        }
+
+        .highlight {
+            animation: pulse 2s ease-in-out infinite;
+            animation-delay: 1s;
+        }
+
+        .progress-fill {
+            transition: width 0.5s ease;
+        }
+
+        @keyframes shimmer {
+            0% {
+                background-position: -1000px 0;
+            }
+            100% {
+                background-position: 1000px 0;
+            }
+        }
+
+        .progress-fill::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(90deg, 
+                transparent, 
+                rgba(255, 255, 255, 0.3), 
+                transparent
+            );
+            background-size: 1000px 100%;
+            animation: shimmer 2s infinite;
+        }
+
+        .two-column .column ul li {
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .two-column .column ul li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: #F12967;
+            font-weight: bold;
+            animation: slideInLeft 0.5s ease-out forwards;
+            opacity: 0;
+        }
+
+        .slide.active .two-column .column ul li::before {
+            animation-delay: inherit;
+        }
+
+        /* Title Section */
+        .section-title {
+            text-align: center;
+            background: linear-gradient(135deg, #F12967 0%, #c41e5e 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section-title::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .section-title .section-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-title h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3), 0 0 20px rgba(255, 255, 255, 0.2);
+            animation: fadeInScale 1s ease-out;
+            letter-spacing: 2px;
+        }
+
+        .section-title .subtitle {
+            font-size: 1.5rem;
+            opacity: 0.95;
+            margin-bottom: 40px;
+            color: rgba(255, 255, 255, 0.95);
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+            animation: slideUpFade 1s ease-out 0.3s both;
+        }
+
+        .section-title .meta {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            margin-top: 60px;
+            color: rgba(255, 255, 255, 0.9);
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+            animation: slideUpFade 1s ease-out 0.6s both;
+        }
+
+        .section-title .meta strong {
+            color: rgba(255, 255, 255, 1);
+            font-weight: 600;
+        }
+
+        /* Content Slides */
+        h1 {
+            color: #F12967;
+            font-size: 3rem;
+            margin-bottom: 40px;
+            border-bottom: 3px solid #F12967;
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            color: #0f172a;
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        p {
+            color: #475569;
+            font-size: 1.15rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            color: #475569;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .phase-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .phase-card {
+            background: #f8fafc;
+            border-left: 5px solid #F12967;
+            padding: 25px;
+            border-radius: 8px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .phase-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 10px 25px rgba(241, 41, 103, 0.25);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .phase-card h3::before {
+            content: '';
+            display: inline-block;
+            margin-right: 8px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes iconBounce {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-5px) rotate(5deg);
+            }
+        }
+
+        .phase-card h3 {
+            position: relative;
+        }
+
+        .phase-card h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            width: 0;
+            height: 2px;
+            background: #F12967;
+            animation: expandWidth 0.8s ease-out forwards;
+            animation-delay: 0.5s;
+        }
+
+        @keyframes expandWidth {
+            from {
+                width: 0;
+            }
+            to {
+                width: 100%;
+            }
+        }
+
+        .phase-card h3 {
+            color: #F12967;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .phase-card ul {
+            margin-left: 20px;
+            font-size: 0.95rem;
+        }
+
+        .phase-card li {
+            font-size: 0.95rem;
+            margin-bottom: 10px;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 30px;
+        }
+
+        .column h3 {
+            color: #F12967;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+        }
+
+        .column ul {
+            margin-left: 20px;
+        }
+
+        .column li {
+            font-size: 1rem;
+            margin-bottom: 12px;
+        }
+
+        .metric-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+            font-size: 0.95rem;
+        }
+
+        .metric-table th {
+            background: #F12967;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .metric-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e2e8f0;
+            color: #475569;
+        }
+
+        .metric-table tr:hover {
+            background: #f8fafc;
+        }
+
+        .fte-explanation {
+            background: linear-gradient(135deg, #fef2f8 0%, #f0f9ff 100%);
+            border-left: 5px solid #F12967;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .resource-item {
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #F12967;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .resource-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(241, 41, 103, 0.15);
+        }
+
+        .resource-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .resource-item strong {
+            color: #0f172a;
+            font-size: 1.05rem;
+            flex: 1;
+        }
+
+        .resource-percentage {
+            background: #F12967;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .resource-desc {
+            color: #64748b;
+            font-size: 0.95rem;
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        .fte-summary {
+            background: #f8fafc;
+            padding: 15px 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 20px;
+            border: 2px dashed #cbd5e1;
+        }
+
+        .risk-item {
+            background: #fff7ed;
+            border-left: 4px solid #f59e0b;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+
+        .risk-item strong {
+            color: #92400e;
+        }
+
+        .risk-item p {
+            color: #b45309;
+            font-size: 1rem;
+            margin: 0;
+        }
+
+
+        .progress-bar {
+            height: 5px;
+            background: rgba(226, 232, 240, 0.5);
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #F12967 0%, #f59e0b 50%, #F12967 100%);
+            background-size: 200% 100%;
+            transition: width 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(241, 41, 103, 0.5);
+            animation: gradientShift 3s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+        }
+
+        .progress-fill::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(90deg, 
+                transparent, 
+                rgba(255, 255, 255, 0.3), 
+                transparent
+            );
+            background-size: 1000px 100%;
+            animation: shimmer 2s infinite;
+        }
+
+        .highlight {
+            background: #fef08a;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+
+        .success-box {
+            background: #ecfdf5;
+            border-left: 5px solid #10b981;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .success-box::before {
+            content: '✓';
+            position: absolute;
+            left: 20px;
+            top: 20px;
+            font-size: 1.5rem;
+            color: #10b981;
+            font-weight: bold;
+            animation: scaleIn 0.5s ease-out forwards;
+            animation-delay: 0.3s;
+            opacity: 0;
+        }
+
+        .success-box strong {
+            margin-left: 30px;
+        }
+
+        @keyframes checkmark {
+            0% {
+                transform: scale(0) rotate(-45deg);
+                opacity: 0;
+            }
+            50% {
+                transform: scale(1.2) rotate(-45deg);
+            }
+            100% {
+                transform: scale(1) rotate(0deg);
+                opacity: 1;
+            }
+        }
+
+        .success-box strong {
+            color: #047857;
+        }
+
+        .success-box p {
+            color: #065f46;
+            margin: 0;
+        }
+
+        /* Laptop/Tablet Responsive (768px - 1024px) */
+        @media (max-width: 1024px) and (min-width: 769px) {
+            .section {
+                padding: 60px 50px;
+            }
+
+            .resource-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+
+            .phase-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+        }
+
+        /* Mobile Responsive (up to 768px) */
+        @media (max-width: 768px) {
+            .section {
+                padding: 40px 25px;
+                min-height: auto;
+            }
+
+            .controls {
+                padding: 15px 20px;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+                margin-bottom: 25px;
+            }
+
+            h2 {
+                font-size: 1.4rem;
+                margin-bottom: 20px;
+            }
+
+            .phase-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .two-column {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .section-title h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-title .subtitle {
+                font-size: 1.2rem;
+            }
+
+            .resource-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .resource-item {
+                padding: 15px;
+            }
+
+            .resource-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+
+            .resource-percentage {
+                align-self: flex-start;
+            }
+
+            .fte-explanation {
+                padding: 15px;
+            }
+
+            .fte-explanation h3 {
+                font-size: 1.1rem;
+            }
+
+            .fte-explanation p {
+                font-size: 0.9rem;
+            }
+
+            .metric-table {
+                font-size: 0.85rem;
+                display: block;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .metric-table th,
+            .metric-table td {
+                padding: 10px 8px;
+            }
+
+            .phase-card {
+                padding: 20px;
+            }
+
+            .success-box {
+                padding: 15px;
+            }
+
+            .success-box strong {
+                display: block;
+                margin-bottom: 8px;
+            }
+        }
+
+        /* Small Mobile (up to 480px) */
+        @media (max-width: 480px) {
+            .slide {
+                padding: 25px 15px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+
+            .resource-item strong {
+                font-size: 0.95rem;
+            }
+
+            .resource-desc {
+                font-size: 0.85rem;
+            }
+
+            .fte-explanation p {
+                font-size: 0.85rem;
+            }
+
+            button {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+<div class="presentation-container">
+    <!-- Section 1: Title -->
+    <section class="section section-title visible">
+        <div class="section-content">
+            <h1>Party to Go</h1>
+            <p class="subtitle">Phase 0–1 Implementation Plan</p>
+            <p class="subtitle">90-Day Nashik Launch Roadmap</p>
+            <div class="meta">
+                <p><strong>Prepared by:</strong> Four Pillars Infotech</p>
+                <p><strong>Date:</strong> January 7, 2026</p>
+                <p><strong>Version:</strong> v1.0</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Executive Summary -->
+    <section class="section">
+        <div class="section-content">
+            <h1>Executive Summary</h1>
+            <p><strong>Launch Goal:</strong> Party to Go MVP in Nashik in 90 days (12 weeks across 4 phases)</p>
+            
+            <h2 style="font-size: 1.5rem; color: #0f172a; margin-top: 30px;">Target Market</h2>
+            <ul>
+                <li>Premium residential societies &amp; gated communities (weekly/monthly events)</li>
+                <li>Home house-parties (25–120 pax)</li>
+                <li>Small corporate MIDC events (30–80 pax)</li>
+            </ul>
+
+            <h2 style="font-size: 1.5rem; color: #0f172a; margin-top: 30px;">MVP Launch with</h2>
+            <ul>
+                <li><strong>Supply:</strong> 15 chefs, 7 decorators, 10 DJs</li>
+                <li><strong>Volume:</strong> 5–10 events/week by week 12</li>
+                <li><strong>Success Metrics:</strong> 30–40 events, 4.2+ rating, 40%+ repeat customers</li>
+            </ul>
+
+            <h2 style="font-size: 1.5rem; color: #0f172a; margin-top: 30px;">Tech Stack</h2>
+            <p>React (frontend) + Node.js (backend) + PostgreSQL (database), deployed on AWS/Heroku + Vercel</p>
+        </div>
+    </section>
+
+    <!-- Section 3: Phase 0 Overview -->
+    <section class="section">
+        <div class="section-content">
+            <h1>Phase 0: Ground Setup (Week 1–2)</h1>
+            <p style="font-size: 1.2rem; color: #F12967; margin-bottom: 30px;"><strong>Objective:</strong> Finalize vendor supply, define SOPs, prep tech foundation</p>
+
+            <div class="two-column">
+                <div class="column">
+                    <h3>🏘️ Offline (Nashik)</h3>
+                    <ul>
+                        <li><strong>Map societies:</strong> 10–15 premium gated communities (Hari Laxmi, Manohar Gardens, Nayantara, etc.)</li>
+                        <li><strong>Vendor curation:</strong> 15 chefs, 7 decorators, 10 DJs</li>
+                        <li><strong>SOP definition:</strong> Hygiene, timing, compliance, rain contingency</li>
+                        <li><strong>Venue profiles:</strong> Capacity, parking, noise limits, contact info</li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h3>💻 Tech (React/Node)</h3>
+                    <ul>
+                        <li><strong>Architecture:</strong> Tech stack finalized, deployment strategy</li>
+                        <li><strong>Data models:</strong> Users, Vendors, Packages, Bookings, Venues, Ratings</li>
+                        <li><strong>Repositories:</strong> GitHub repos created (backend + frontend)</li>
+                        <li><strong>API planning:</strong> Auth, vendors, packages, bookings, ratings, venues</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="success-box" style="margin-top: 40px;">
+                <strong>✓ Phase 0 Gate:</strong>
+                <p>Vendor list completed + SOP document signed + GitHub repos ready to code</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Phase 1 Overview -->
+    <section class="section">
+        <div class="section-content">
+            <h1>Phase 1: MVP Build &amp; Internal Pilot (Week 3–6)</h1>
+            <p style="font-size: 1.2rem; color: #F12967; margin-bottom: 30px;"><strong>Objective:</strong> Build working MVP, validate with 3–5 internal events</p>
+
+            <div class="two-column">
+                <div class="column">
+                    <h3>🏘️ Offline Testing</h3>
+                    <ul>
+                        <li><strong>Week 3:</strong> Kids birthday party (30 pax)</li>
+                        <li><strong>Week 4:</strong> Society terrace gathering (40 pax)</li>
+                        <li><strong>Week 5:</strong> Corporate tea &amp; snacks MIDC (50 pax)</li>
+                        <li><strong>Outcome:</strong> Refine SOPs, validate vendor workflows</li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h3>💻 MVP Development</h3>
+                    <ul>
+                        <li><strong>React app:</strong> Browse, book, track, profile</li>
+                        <li><strong>Vendor panel:</strong> Dashboard, checklist, status updates</li>
+                        <li><strong>Admin dashboard:</strong> CRUD vendors, packages, bookings</li>
+                        <li><strong>Node.js backend:</strong> APIs, vendor assignment, slot management</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="success-box" style="margin-top: 40px;">
+                <strong>✓ Phase 1 Gate:</strong>
+                <p>MVP deployed + 5 internal events tested + SOPs refined</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Phase 1.5 & Phase 2 -->
+    <section class="section">
+        <div class="section-content">
+            <h1>Phase 1.5 &amp; 2: Launch &amp; Scale (Week 7–12)</h1>
+
+            <div class="phase-grid">
+                <div class="phase-card">
+                    <h3>📍 Phase 1.5: Pilot Launch (Week 7–8)</h3>
+                    <ul>
+                        <li>Close 3–5 society partnerships</li>
+                        <li>Execute 3–4 live paid events</li>
+                        <li>Capture testimonials &amp; photos</li>
+                        <li>Add referral system, venue profiles, ratings</li>
+                    </ul>
+                </div>
+                <div class="phase-card">
+                    <h3>🚀 Phase 2: Optimize &amp; Scale (Week 9–12)</h3>
+                    <ul>
+                        <li>Promote top 5 chefs, 3 decorators</li>
+                        <li>Expand vendors: 20–25 chefs, 10–12 decorators</li>
+                        <li>Auto-suggest packages, analytics dashboard</li>
+                        <li>Target: 30–40 events, 4.2+ rating, 40%+ repeats</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="success-box" style="margin-top: 40px;">
+                <strong>✓ Week 12 Launch Gate:</strong>
+                <p>35+ events executed • 4.0+ avg rating • 80%+ vendor retention • Zero major incidents • Ready to scale</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: MVP Product Features -->
+    <section class="section">
+        <div class="section-content">
+            <h1>MVP Product: Three Apps</h1>
+
+            <div class="phase-grid">
+                <div class="phase-card">
+                    <h3>👤 Customer Web App</h3>
+                    <ul>
+                        <li>Home &amp; search</li>
+                        <li>Browse packages (cuisine, budget)</li>
+                        <li>Multi-step booking</li>
+                        <li>Real-time slot availability</li>
+                        <li>Track status &amp; history</li>
+                        <li>Post-event ratings</li>
+                    </ul>
+                </div>
+                <div class="phase-card">
+                    <h3>👨‍🍳 Vendor Mini-Panel</h3>
+                    <ul>
+                        <li>OTP login (mobile-first)</li>
+                        <li>Today &amp; upcoming bookings</li>
+                        <li>Event detail with checklist</li>
+                        <li>Status update buttons</li>
+                        <li>Customer contact &amp; chat</li>
+                        <li>Earnings &amp; ratings view</li>
+                    </ul>
+                </div>
+                <div class="phase-card">
+                    <h3>⚙️ Admin Dashboard</h3>
+                    <ul>
+                        <li>Vendor CRUD &amp; activation</li>
+                        <li>Package management</li>
+                        <li>Bookings &amp; assignment</li>
+                        <li>Venue profiles</li>
+                        <li>Analytics &amp; reports</li>
+                        <li>SLA tracking</li>
+                    </ul>
+                </div>
+                <div class="phase-card">
+                    <h3>🛠️ Tech Stack</h3>
+                    <ul>
+                        <li><strong>Frontend:</strong> React + Tailwind</li>
+                        <li><strong>Backend:</strong> Node.js + Express</li>
+                        <li><strong>Database:</strong> PostgreSQL</li>
+                        <li><strong>Deployment:</strong> AWS/Heroku + Vercel</li>
+                        <li><strong>Optional:</strong> Twilio SMS, Razorpay</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Resources & Budget -->
+    <section class="section">
+        <div class="section-content">
+            <h1>Resources &amp; Team Allocation (90 Days)</h1>
+
+            <div class="fte-explanation">
+                <h3 style="color: #F12967; font-size: 1.2rem; margin-bottom: 10px;">📊 What is FTE?</h3>
+                <p style="color: #475569; font-size: 1rem; line-height: 1.6; margin: 0;">
+                    <strong>FTE (Full-Time Equivalent)</strong> measures total team capacity. <strong>4.5 FTE</strong> means we have the equivalent of 4.5 full-time team members working on this project. 
+                    For example: 4 people at 100% + 2 people at 50% = 4.5 FTE total capacity.
+                </p>
+            </div>
+
+            <h2 style="font-size: 1.4rem; color: #0f172a; margin-top: 30px; margin-bottom: 20px;">Team Allocation: 4.5 FTE</h2>
+            
+            <div class="resource-grid">
+            <div class="resource-item">
+                    <div class="resource-header">
+                        <strong>Product Lead</strong>
+                        <span class="resource-percentage">100%</span>
+                    </div>
+                    <p class="resource-desc">Strategy, design, feedback loops</p>
+            </div>
+            <div class="resource-item">
+                    <div class="resource-header">
+                        <strong>Backend Developer</strong>
+                        <span class="resource-percentage">100%</span>
+                    </div>
+                    <p class="resource-desc">Node.js APIs, database, deployment</p>
+            </div>
+            <div class="resource-item">
+                    <div class="resource-header">
+                        <strong>Frontend Developer</strong>
+                        <span class="resource-percentage">100%</span>
+                    </div>
+                    <p class="resource-desc">React apps, UI/UX</p>
+            </div>
+            <div class="resource-item">
+                    <div class="resource-header">
+                        <strong>Nashik Ops Lead</strong>
+                        <span class="resource-percentage">100%</span>
+                    </div>
+                    <p class="resource-desc">Vendor curation, partnerships, coordination</p>
+            </div>
+            <div class="resource-item">
+                    <div class="resource-header">
+                        <strong>QA &amp; Tester</strong>
+                        <span class="resource-percentage">50%</span>
+                    </div>
+                    <p class="resource-desc">Shadow events, bug fixes</p>
+            </div>
+            <div class="resource-item">
+                    <div class="resource-header">
+                        <strong>Content &amp; Social</strong>
+                        <span class="resource-percentage">50%</span>
+                    </div>
+                    <p class="resource-desc">Testimonials, photos, case studies</p>
+                </div>
+            </div>
+
+            <div class="fte-summary">
+                <p style="margin: 0; color: #64748b; font-size: 0.95rem;">
+                    <strong>Total:</strong> 4 × 100% + 2 × 50% = <strong style="color: #F12967;">4.5 FTE</strong>
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Section 8: Success Metrics -->
+    <section class="section">
+        <div class="section-content">
+            <h1>Week 12 Success Metrics &amp; Launch Gate</h1>
+
+            <table class="metric-table">
+                <thead>
+                    <tr>
+                        <th>Metric</th>
+                        <th>Target</th>
+                        <th>How to Track</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Events Executed</strong></td>
+                        <td>30–40</td>
+                        <td>Booking records + photos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Repeat Bookings</strong></td>
+                        <td>≥40%</td>
+                        <td>Count repeat customer IDs</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Avg Customer Rating</strong></td>
+                        <td>≥4.2/5</td>
+                        <td>NPS form results</td>
+                    </tr>
+                    <tr>
+                        <td><strong>SLA Adherence (On-Time)</strong></td>
+                        <td>≥95%</td>
+                        <td>Event checklist tracking</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Vendor Retention</strong></td>
+                        <td>≥80%</td>
+                        <td>Repeat booking frequency</td>
+                    </tr>
+                    <tr>
+                        <td><strong>NPS Score</strong></td>
+                        <td>≥30</td>
+                        <td>Post-event survey</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Execution Margin</strong></td>
+                        <td>15–20% + ₹1,500–2,500 fee</td>
+                        <td>Booking P&amp;L</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2 style="font-size: 1.3rem; color: #0f172a; margin-top: 40px;">✅ GO Signals</h2>
+            <p><span class="highlight">35+ events</span> • <span class="highlight">4.0+ rating</span> • <span class="highlight">80%+ vendor retention</span> • <span class="highlight">35%+ repeat customers</span> • <span class="highlight">Zero major incidents</span> • <span class="highlight">3+ committed societies</span></p>
+
+            <h2 style="font-size: 1.3rem; color: #0f172a; margin-top: 30px;">❌ NO-GO Signals</h2>
+            <p>&lt;25 events • Rating &lt;3.8 • &gt;20% vendor churn • &lt;20% repeat customers • Major issues • No society commitment</p>
+        </div>
+    </section>
+
+    <!-- Section 9: Risk Mitigation -->
+    <section class="section">
+        <div class="section-content">
+            <h1>Risk Mitigation</h1>
+
+            <div class="risk-item">
+                <strong>⚠️ Vendor Flakiness (last-minute cancels)</strong>
+                <p>Backup vendor list + SLA penalties in contract + priority lead rewards for reliability</p>
+            </div>
+
+            <div class="risk-item">
+                <strong>⚠️ Society Approval Delays</strong>
+                <p>Pre-close 3 societies in Phase 0 before tech build + offer pilot discounts</p>
+            </div>
+
+            <div class="risk-item">
+                <strong>⚠️ Customer Dissatisfaction (food/decor)</strong>
+                <p>Verified onboarding + photo audits + immediate feedback loops + incident response SOP</p>
+            </div>
+
+            <div class="risk-item">
+                <strong>⚠️ Payment Delays</strong>
+                <p>Collect on-event (cash/UPI) to avoid chargeback disputes + UPI link for advance deposits</p>
+            </div>
+
+            <div class="risk-item">
+                <strong>⚠️ Scaling Coordination Fatigue</strong>
+                <p>Standardized checklists + vendor panel (reduce manual calls) + ops playbook per event type</p>
+            </div>
+
+            <div class="risk-item">
+                <strong>⚠️ Tech Bugs on Event Day</strong>
+                <p>Full testing with shadow events + 1 team member on-ground per event + quick-fix hotline</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10: Implementation Timeline -->
+    <section class="section">
+        <div class="section-content">
+            <h1>90-Day Implementation Timeline</h1>
+
+            <div class="phase-grid" style="gap: 20px;">
+                <div class="phase-card" style="border-left-color: #F12967; background: linear-gradient(135deg, #fef2f8 0%, #fff7ed 100%);">
+                    <h3 style="color: #F12967;">📅 Week 1–2</h3>
+                    <p><strong>Phase 0: Setup</strong></p>
+                    <ul>
+                        <li>Map societies &amp; venues</li>
+                        <li>Curate vendor supply</li>
+                        <li>Define SOPs</li>
+                        <li>Finalize tech stack</li>
+                    </ul>
+                </div>
+
+                <div class="phase-card" style="border-left-color: #38bdf8; background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);">
+                    <h3 style="color: #38bdf8;">💻 Week 3–6</h3>
+                    <p><strong>Phase 1: Build</strong></p>
+                    <ul>
+                        <li>5 shadow events</li>
+                        <li>Build all 3 apps</li>
+                        <li>Deploy MVP</li>
+                        <li>Refine workflows</li>
+                    </ul>
+                </div>
+
+                <div class="phase-card" style="border-left-color: #10b981; background: linear-gradient(135deg, #f0fdf4 0%, #dbeafe 100%);">
+                    <h3 style="color: #10b981;">🚀 Week 7–8</h3>
+                    <p><strong>Phase 1.5: Launch</strong></p>
+                    <ul>
+                        <li>Close 3–5 societies</li>
+                        <li>Run 3–4 live events</li>
+                        <li>Capture testimonials</li>
+                        <li>Add referrals &amp; ratings</li>
+                    </ul>
+                </div>
+
+                <div class="phase-card" style="border-left-color: #f59e0b; background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);">
+                    <h3 style="color: #f59e0b;">📈 Week 9–12</h3>
+                    <p><strong>Phase 2: Scale</strong></p>
+                    <ul>
+                        <li>Promote top vendors</li>
+                        <li>Expand supply 2x</li>
+                        <li>Analytics dashboard</li>
+                        <li>Hit success metrics</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="success-box" style="margin-top: 40px;">
+                <strong>✓ Next Steps (Immediate):</strong>
+                <p>Week 1–2: Vendor curation • Week 3–4: MVP dev • Week 5: Deploy • Week 6–8: Pilot • Week 9–12: Scale</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 11: Closing -->
+    <section class="section section-title">
+        <div class="section-content">
+            <h1 style="color: white; border-bottom-color: white; font-size: 3rem; margin-bottom: 30px;">Ready to Launch?</h1>
+            <p class="subtitle">Party to Go: 90 Days to Market Leadership in Nashik</p>
+            
+            <div style="margin-top: 60px; background: rgba(255,255,255,0.1); padding: 40px; border-radius: 10px; color: white;">
+                <h2 style="color: white; border: none; margin-bottom: 20px;">Questions &amp; Next Steps</h2>
+                <p style="color: white; font-size: 1.1rem; margin-bottom: 15px;"><strong>Contact:</strong> Sawan | +91 7709 186 161</p>
+                <p style="color: white; font-size: 1.1rem;"><strong>Email:</strong> sawang@4pillarsinfotechindia.com</p>
+            </div>
+
+            <p class="meta" style="margin-top: 60px; color: rgba(255,255,255,0.7);">
+                <strong>Confidential | Four Pillars Infotech India Pvt. Ltd.</strong>
+            </p>
+        </div>
+    </section>
+</div>
+
+<script>
+    // Throttle function for smooth scroll performance
+    function throttle(func, wait) {
+        let timeout;
+        return function executedFunction(...args) {
+            const later = () => {
+                clearTimeout(timeout);
+                func(...args);
+            };
+            clearTimeout(timeout);
+            timeout = setTimeout(later, wait);
+        };
+    }
+
+    // Enhanced scroll progress bar with smooth animation
+    function updateProgressBar() {
+        const windowHeight = window.innerHeight;
+        const documentHeight = document.documentElement.scrollHeight;
+        const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+        const scrollPercent = Math.min((scrollTop / (documentHeight - windowHeight)) * 100, 100);
+        const progressFill = document.getElementById('progressFill');
+        if (progressFill) {
+            progressFill.style.width = Math.max(scrollPercent, 0) + '%';
+        }
+    }
+
+    // Smooth scroll handler
+    const smoothScrollHandler = throttle(updateProgressBar, 10);
+
+    // Intersection Observer for scroll-triggered animations with better performance
+    const observerOptions = {
+        threshold: [0.1, 0.2, 0.3],
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                
+                // Add pulse animation to highlights when visible
+                const highlights = entry.target.querySelectorAll('.highlight');
+                highlights.forEach((highlight, index) => {
+                    setTimeout(() => {
+                        highlight.style.animation = 'pulse 2s ease-in-out infinite';
+                    }, 1000 + (index * 200));
+                });
+            }
+        });
+    }, observerOptions);
+
+    // Initialize on page load
+    document.addEventListener('DOMContentLoaded', () => {
+        const sections = document.querySelectorAll('.section');
+        
+        // Observe all sections for animations
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+
+        // Make title section visible immediately with animation
+        const titleSection = document.querySelector('.section-title');
+        if (titleSection) {
+            titleSection.classList.add('visible');
+            // Ensure title content is visible
+            const titleContent = titleSection.querySelector('.section-content');
+            if (titleContent) {
+                titleContent.style.opacity = '1';
+                titleContent.style.transform = 'translateY(0)';
+            }
+        }
+
+        // Enhanced scroll event listener with throttling
+        window.addEventListener('scroll', smoothScrollHandler, { passive: true });
+        
+        // Initial progress bar update
+        updateProgressBar();
+
+        // Add smooth scroll behavior for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    });
+
+    // Handle window resize for progress bar
+    window.addEventListener('resize', throttle(updateProgressBar, 100));
+</script>
+
+</body>
+</html>
